@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE Commande SYSTEM "Commande.dtd">
+<Commande>
+  <BonCommande identifiant="bon1">
+    <Entreprise identifiant="Entr1">
+      <Nom>Dupont Informatique</Nom>
+      <Adresse>12 rue des Lilas, 54500 Vandoeuvre-les-Nancy</Adresse>
+      <Numero>0383123456</Numero>
+    </Entreprise>
+    <Organisation identifiant="Org1">
+      <Nom>Mairie de Nancy</Nom>
+      <Adresse>1 place Stanislas, 54000 Nancy</Adresse>
+      <Numero>0383853000</Numero>
+    </Organisation>
+    <Date>2026-11-02</Date>
+    <MontantTotal>450.00</MontantTotal>
+    <Detail>Commande de claviers pour le service administratif</Detail>
+    <Produit identifiant="Prod1">
+      <Reference>REF-1001</Reference>
+      <Intitule>Clavier mecanique AZERTY</Intitule>
+      <Quantite>10</Quantite>
+      <PrixUnit>45.00</PrixUnit>
+    </Produit>
+  </BonCommande>
+
+  <BonCommande identifiant="bon2">
+    <Entreprise identifiant="Entr2">
+      <Nom>Lorraine Bureautique</Nom>
+      <Adresse>25 avenue de la Liberation, 54000 Nancy</Adresse>
+      <Numero>0383654321</Numero>
+    </Entreprise>
+    <Organisation identifiant="Org2">
+      <Nom>Universite de Lorraine</Nom>
+      <Adresse>34 cours Leopold, 54000 Nancy</Adresse>
+      <Numero>0372749000</Numero>
+    </Organisation>
+    <Date>2026-11-09</Date>
+    <MontantTotal>959.50</MontantTotal>
+    <Detail>Equipement de la salle informatique B12</Detail>
+    <Produit identifiant="Prod2">
+      <Reference>REF-2001</Reference>
+      <Intitule>Ecran 24 pouces Full HD</Intitule>
+      <Quantite>5</Quantite>
+      <PrixUnit>129.90</PrixUnit>
+    </Produit>
+    <Produit identifiant="Prod3">
+      <Reference>REF-2002</Reference>
+      <Intitule>Souris sans fil</Intitule>
+      <Quantite>20</Quantite>
+      <PrixUnit>15.50</PrixUnit>
+    </Produit>
+  </BonCommande>
+
+  <BonCommande identifiant="bon3">
+    <Entreprise identifiant="Entr3">
+      <Nom>Est Numerique SARL</Nom>
+      <Adresse>8 boulevard Joffre, 54000 Nancy</Adresse>
+      <Numero>0383987654</Numero>
+    </Entreprise>
+    <Organisation identifiant="Org3">
+      <Nom>Centre Hospitalier Regional</Nom>
+      <Adresse>29 avenue du Marechal de Lattre de Tassigny, 54000 Nancy</Adresse>
+      <Numero>0383852100</Numero>
+    </Organisation>
+    <Date>2026-11-16</Date>
+    <MontantTotal>3267.00</MontantTotal>
+    <Detail>Renouvellement des postes nomades du personnel soignant</Detail>
+    <Produit identifiant="Prod4">
+      <Reference>REF-3001</Reference>
+      <Intitule>Ordinateur portable 15 pouces</Intitule>
+      <Quantite>3</Quantite>
+      <PrixUnit>899.00</PrixUnit>
+    </Produit>
+    <Produit identifiant="Prod5">
+      <Reference>REF-3002</Reference>
+      <Intitule>Station d'accueil USB-C</Intitule>
+      <Quantite>3</Quantite>
+      <PrixUnit>120.00</PrixUnit>
+    </Produit>
+    <Produit identifiant="Prod6">
+      <Reference>REF-3003</Reference>
+      <Intitule>Sacoche de transport</Intitule>
+      <Quantite>6</Quantite>
+      <PrixUnit>35.00</PrixUnit>
+    </Produit>
+  </BonCommande>
+</Commande>

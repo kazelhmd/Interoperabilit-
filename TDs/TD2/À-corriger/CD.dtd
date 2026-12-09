@@ -1,0 +1,15 @@
+<!ELEMENT CD (Composition+)>
+<!ELEMENT Composition (Titre+, Interprete+, Genre+, Piste+, Pochette*, site?)>
+<!ELEMENT Piste (Titre, Compositeur+, Duree?)>
+<!ELEMENT Titre (#PCDATA)>
+<!ELEMENT Interprete (#PCDATA)>
+<!ELEMENT Genre (#PCDATA)>
+<!ELEMENT Compositeur (#PCDATA)>
+<!ELEMENT Duree (#PCDATA)>
+<!ELEMENT Pochette EMPTY>
+<!ELEMENT site (#PCDATA)>
+<!ATTLIST Pochette
+  urlface CDATA #REQUIRED
+  urldos  CDATA #IMPLIED
+>
+

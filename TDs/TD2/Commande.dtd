@@ -1,0 +1,20 @@
+<!ELEMENT Commande (BonCommande+)>
+<!ELEMENT BonCommande (Entreprise, Organisation, Date, MontantTotal, Detail, Produit+)>
+<!ELEMENT Entreprise (Nom, Adresse, Numero, Fax?)>
+<!ELEMENT Organisation (Nom, Adresse, Numero, Fax?)>
+<!ELEMENT Nom (#PCDATA)>
+<!ELEMENT Adresse (#PCDATA)>
+<!ELEMENT Numero (#PCDATA)>
+<!ELEMENT Fax (#PCDATA)>
+<!ELEMENT Date (#PCDATA)>
+<!ELEMENT MontantTotal (#PCDATA)>
+<!ELEMENT Detail (#PCDATA)>
+<!ELEMENT Produit (Reference, Intitule, Quantite, PrixUnit)>
+<!ELEMENT Reference (#PCDATA)>
+<!ELEMENT Intitule (#PCDATA)>
+<!ELEMENT Quantite (#PCDATA)>
+<!ELEMENT PrixUnit (#PCDATA)>
+<!ATTLIST BonCommande identifiant CDATA #REQUIRED>
+<!ATTLIST Produit identifiant CDATA #REQUIRED>
+<!ATTLIST Entreprise identifiant CDATA #REQUIRED>
+<!ATTLIST Organisation identifiant CDATA #REQUIRED>

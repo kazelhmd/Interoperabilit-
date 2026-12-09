@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Films td5</title>
+    </head>
+    <body>
+        <div id="listeFilms"></div>
+    </body>
+
+
+    <script>
+        async function init() {
+            const parser = new DOMParser();
+            const xsltProc = new XSLTProcessor()
+            const films= document.getElementById('listeFilms')
+
+
+            const xsl = await fetch('films3.xsl')
+            const xml = await fetch('films.xml')
+            const xslText = await xsl.text()
+            const xslStylesheet = parser.parseFromString(xslText, "application/xml");
+            xsltProc.importStylesheet(xslStylesheet);
+            const xmlText = await xml.text()
+            const xmlDoc = parser.parseFromString(xmlText, "application/xml");
+
+            const fragment = xsltProc.transformToFragment(xmlDoc, document);
+            films.replaceChildren(fragment);
+        }
+        init()
+        
+
+    </script>
+</html>
