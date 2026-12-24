@@ -17,7 +17,7 @@
 
 
             const xsl = await fetch('films3.xsl')
-            const xml = await fetch('films.xml')
+            const xml = await fetch('https://webetu.iutnc.univ-lorraine.fr/~boniface5/interop/ressources/films_utf.xml')
             const xslText = await xsl.text()
             const xslStylesheet = parser.parseFromString(xslText, "application/xml");
             xsltProc.importStylesheet(xslStylesheet);
